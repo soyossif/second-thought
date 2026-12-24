@@ -13,6 +13,10 @@ Second Thought listens along during real conversations and puts short, timely no
   <img src="images/hud-feelings.png" width="49%" alt="Feelings note: She may feel unheard. Try reflecting back before answering.">
 </p>
 
+<p>
+  <img src="images/hud-two-notes.png" width="49%" alt="Newest layout: an urgent note above a question to ask, with phone battery, glasses battery and clock along the top">
+</p>
+
 *Notes as they appear on the MemoMind One display (600×350, green monochrome), rendered by the plugin.*
 
 ## What it does
@@ -25,6 +29,16 @@ Second Thought listens along during real conversations and puts short, timely no
 - **Recaps afterwards**, with facts, decisions and action items, and you can ask the glasses about any past conversation.
 
 It works for everyday talk, appointments, meetings and arguments.
+
+## On the glasses
+
+- **Notes come and go by themselves.** Most fade after several seconds; ones that need you to act stay until you deal with them.
+- **Two notes at once** when something urgent arrives on top of another note.
+- **Nod** for "got it", **shake** to dismiss, **press** for more or to look back through earlier notes.
+- **A menu on the glasses** (double press) to pause listening, browse past notes and change how chatty it is, how often notes appear, the mode and the model.
+- **Hold to hide** the display, hold again to bring it back.
+- **Always-on corner bar:** phone battery, glasses battery and a clock, even while the display is hidden.
+- **Reconnects by itself** when the phone's connection drops.
 
 ## How it works
 
@@ -40,7 +54,7 @@ flowchart LR
 ```
 
 - **Phone plugin** (MemoMind PhoneSDK, HTML/JS) streams the glasses' audio to the PC and draws notes on the HUD.
-- **Glasses side** uses MemoMind's Web Bridge glasses plugin for display, buttons and head gestures (nod = got it, shake = skip, double press = more).
+- **Glasses side** uses MemoMind's Web Bridge glasses plugin for display, buttons and head gestures, with a small addition that reports the glasses' battery.
 - **Speech-to-text runs locally** on the PC's graphics card, with speaker labels.
 - **Notes come from Claude.** Haiku by default, stepping up to Sonnet for high-stakes moments (money, strong emotion, urgent follow-ups). The intelligence level can be changed by voice or in settings, and Opus only runs when chosen.
 - **One timing gate** decides when a note is worth showing: everyday notes wait for a pause in the talk, urgent ones go straight through.
@@ -56,4 +70,6 @@ A 0–10 "how chatty" dial, sliders for how often notes may appear, and an autom
 
 ## Status
 
-Built and tested in MemoMind's Desktop Studio simulator. Note quality has been tuned over multiple rounds of test conversations. Waiting for access to real-device testing through MemoMind's developer program.
+A personal project, running on real MemoMind One glasses, with note quality tuned over multiple rounds of test conversations. The newest additions (the battery bar and faster reconnecting) have been tested in MemoMind's simulator and are next up for the glasses.
+
+The source code isn't public. This page describes what the app does.
