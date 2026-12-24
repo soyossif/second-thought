@@ -2,7 +2,7 @@
 
 **An always-on conversation companion for MemoMind One smart glasses.**
 
-Second Thought listens along during real conversations and puts short, timely notes in your line of sight: key facts, questions worth asking, contradictions, counterpoints, emotional cues, and urgent warnings. It doesn't make you pull out a phone, and it doesn't talk over anyone. Say "Hey Second Thought" and a question, and the answer appears on the glasses. After each conversation it shows a recap, and you can ask the glasses about past conversations.
+Second Thought listens along during real conversations and puts short, timely notes in your line of sight: key facts, questions worth asking, contradictions, counterpoints, emotional cues, and urgent warnings. It doesn't make you pull out a phone, and it doesn't talk over anyone. Say "Hey Second Thought" and a question, and the answer appears on the glasses. After each conversation a recap is ready on the glasses and the phone, and you can ask the glasses about past conversations.
 
 <p>
   <img src="images/hud-urgent.png" width="49%" alt="Urgent note on the glasses: Don't sign yet, the monthly fee is $400, not $40">
@@ -21,6 +21,10 @@ Second Thought listens along during real conversations and puts short, timely no
   <img src="images/hud-answer.png" width="49%" alt="An answer to a spoken question about whether a brake repair quote is fair">
   <img src="images/hud-past-note.png" width="49%" alt="Looking back at a past note, with what each button does underneath">
 </p>
+<p>
+  <img src="images/hud-recap-ready.png" width="49%" alt="Recap ready, with the title of the conversation">
+  <img src="images/hud-recap.png" width="49%" alt="The brief recap of a conversation about a brake repair quote">
+</p>
 
 *Screens as drawn for the MemoMind One display (600×350, green monochrome), captured in MemoMind's simulator with example data.*
 
@@ -32,7 +36,7 @@ Second Thought listens along during real conversations and puts short, timely no
 - **Spots contradictions.** "Said rent was $1,200 three minutes ago, now $1,500."
 - **Warns you before costly mistakes.** Urgent notes skip the queue, for example a quoted price far above normal in a conversation about a purchase.
 - **Reads the room.** Gentle emotional cues during heated or sensitive talks.
-- **Recaps afterwards**, with facts, decisions and action items, and you can ask the glasses about any past conversation.
+- **Recaps afterwards.** "Recap ready" comes up on the glasses: a press opens a brief summary and the to-dos, a shake dismisses it. The phone keeps the full recaps, with facts, decisions and action items. You can also ask about past conversations.
 
 It works for everyday talk, appointments, meetings and arguments.
 
@@ -55,7 +59,7 @@ It works for everyday talk, appointments, meetings and arguments.
 | Shake | Skip the note | – | Close |
 | Hold | Hide or show the display | Hide or show the display | Hide or show the display |
 
-The menu pauses listening, opens past notes, and changes how chatty it is, how often notes appear, the mode and the model. In past notes, a press goes one older and a shake goes back to the main screen; they fade 10 seconds after the last press.
+The menu pauses listening, opens past notes and the last recap, and changes how chatty it is, how often notes appear, the mode and the model. In past notes, a press goes one older and a shake goes back to the main screen; they fade 10 seconds after the last press.
 
 ## How it works
 
@@ -80,10 +84,12 @@ flowchart LR
 
 <p>
   <img src="images/phone-main.png" width="32%" alt="Main screen: PC and glasses connected, listening, and the last note, an urgent one">
+  <img src="images/phone-recaps.png" width="32%" alt="Recaps: a list of past conversations, one opened with its summary, to-dos and key facts">
   <img src="images/phone-settings.png" width="32%" alt="Settings: how chatty, adjust to the situation, how often notes may appear, wait for a pause">
 </p>
 
 - **Main screen:** whether the PC, the glasses and the microphone are working, start, stop and pause, the last note and the earlier ones.
+- **Recaps:** the latest conversations, each with a summary, to-dos, open questions and key facts.
 - **How chatty:** a 0–10 dial, with an option to get quieter or chattier by itself as the conversation changes.
 - **How often:** separate sliders for everyday and urgent notes, and whether everyday notes wait for a pause in the talk.
 
